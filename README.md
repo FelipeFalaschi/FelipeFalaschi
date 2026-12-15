@@ -1,8 +1,6 @@
 ## Olá, eu sou o Felipe Falaschi!! 👋
 
 <div>
- <a ref="https://beacons.ai/FelipeFalaschi">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=FelipeFalaschi&show_icons=true&theme=dracul&include_all_commits=true&count_private=true"/>
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FelipeFalaschi&layout=compact&langs_count=16&theme=dracula"/>
 </div>
 
